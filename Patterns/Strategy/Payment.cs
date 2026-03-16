@@ -4,7 +4,7 @@ using System;
 
 namespace PizzaOrdering
 {
-    public class Payment
+    public class Payment: IPaymentStrategy
     {
         public void Pay(double amount)
         {
